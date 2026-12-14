@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>25 Best Claude Skills &amp; MCP Servers to Make Money in 2026</title>
+<meta name="description" content="The Annual Issue 2026: every pick with three ways to make money, the prompt that works, a copy-ready Agent Studio template and a picture of the workflow.">
+<meta name="robots" content="noindex">
+<meta name="author" content="Jason Colapietro">
+<style>body{max-width:720px;margin:40px auto;padding:0 16px;font:17px/1.6 system-ui,sans-serif;color:#242426}img{max-width:100%}pre{white-space:pre-wrap;background:#f3f5f9;padding:12px;border-radius:8px}</style>
+</head><body><article>
+<h1>25 Best Claude Skills &amp; MCP Servers to Make Money in 2026</h1>
+<h2>The Annual Issue 2026: every pick with three ways to make money, the prompt that works, a copy-ready Agent Studio template and a picture of the workflow.</h2>
+<figure><img src="https://jasoncolapietro.github.io/annual-issue-2026/img/00-github-stars-chart.png" alt="Bar chart of picks 4 to 25 ranked by GitHub stars on December 13, 2026, from Superpowers at 337k to LinkedIn Skills at 6.6k, plus the three Suede picks"><figcaption>Picks 4 to 25 by GitHub stars, December 13, 2026, plus the three picks from the Suede stack</figcaption></figure>
+<h3>Editor&#x27;s note</h3>
+<p>2026 was the year skills and plugins became the real business layer of AI. The model is the engine; a skill is the job description that turns it into a worker you can bill for.</p>
+<p>This issue ranks 25 of them. Three come from our own Suede stack, the ones we run every day for client work. The other 22 are the most starred, forked and talked-about skills, plugins and MCP servers on GitHub this year, picked for one thing: a clear path to revenue.</p>
+<p>Every entry gets three ways to make money with it, a wrong prompt and a right prompt, and a ready-to-paste Suede Agent Studio template, so the work runs on autopilot instead of on your calendar.</p>
+<p>A star count tells you a tool is popular. It rarely tells you why. Most of these repos read like developer toys until you put one to work on a real business problem, with a real client, a schedule and a payout. That is when the reason a hundred thousand people forked it becomes obvious. The templates below are that step: each one shows the skill doing a job you can sell.</p>
+<p><strong>How the 22 were picked:</strong> GitHub stars and forks pulled on December 13, 2026, filtered to tools that sell, ship, market or save real money. Pure link lists and trading bots were left out.</p>
+<h3>How to run any entry on autopilot</h3>
+<p>Each pick ends with a Suede Agent Studio template. Paste it into the agent&#x27;s HEARTBEAT.md at agents.suedeai.ai, load the named skill, and the agent runs the play on its schedule. Results land in the CRM, and a push notification brings you in at the handoff point.</p>
+<p>Every template uses the same seven fields:</p>
+<pre>AGENT: what the agent is called in Agent Studio
+SKILLS: the skill or plugin it loads
+HEARTBEAT: how often it wakes up
+TRIGGER: the event that starts a run
+STEPS: the play, in order
+OUTPUT: where the finished work goes (CRM, Buffer, Metricool, inbox)
+HANDOFF: when it pushes to you or a salesperson</pre>
+<p>The three use cases above each template are the money angles. Pick the one that fits your business, then swap it into the STEPS line.</p>
+<p>Each entry also carries two prompts. The first is the way most people ask, and it is the reason most people decide a skill is overrated. The second is the same request done properly. The pattern repeats across all 25: name the skill, hand it the facts, define the finished deliverable, and say where the agent stops and you decide.</p>
+<p>Each template is followed by a picture of the workflow and links to the ready-made Suede templates that fit it. Agent Studio ships <a href="https://suedeai.app/templates">128 templates</a>, and a <a href="https://agents.suedeai.ai/build/new">blank Studio canvas</a> is one click away for anything custom.</p>
+<h3>The Suede three</h3>
+<h4>1. Suede Creator Skills: the AEO, GEO and SEO pack</h4>
+<p><a href="https://github.com/JasonColapietro/suede-creator-skills">Suede Creator Skills</a> is 67 open-source agent skills for SEO, AI search (GEO and AEO), marketing, AI code review and app delivery. It ships as a Claude Code plugin, a Codex plugin, an MCP server and a PyPI package, and it is the same toolkit Suede uses on six-figure contracts. The pack is graded in public on SEO Skill Bench.</p>
+<p><strong>Ways to make money:</strong></p><ol><li><strong>Monthly AI visibility retainers.</strong> The buyer is any business whose customers ask ChatGPT or Perplexity before they ask Google. Each month the skills check the questions buyers ask, record which brands the AI engines name, and rewrite the pages that lose. The client pays a flat monthly fee and gets a report showing mentions gained.</li><li><strong>Paid AEO audits.</strong> A one-time audit is the easiest first sale: one site, one category, one scorecard against three competitors. It ends with a ranked fix list, and that list is the pitch for the retainer.</li><li><strong>White-label for agencies.</strong> Marketing agencies have clients asking about AI search and nobody on staff who does it. You run the skills, put the agency&#x27;s logo on the report, and bill per client per month.</li></ol>
+<p><strong>The wrong prompt</strong></p><pre>Do SEO for my site and get me ranking in ChatGPT.</pre><p><strong>Why it fails:</strong> no site, no buyer questions, no competitors and a goal nobody can measure. The skill has nothing to score.</p>
+<p><strong>The right prompt</strong></p><pre>Use the Suede GEO and AEO skills on [client site]. The client sells payroll software to companies with 20 to 200 staff.
+
+Check the 25 questions a buyer asks before choosing payroll software across ChatGPT, Claude, Gemini and Perplexity. For each question, record which brands get named and whether the client appears.
+
+Compare against [three competitors]. Give me a scorecard, the 5 pages that lose the most questions, and a rewrite of each one.</pre><p><strong>Why it works:</strong> it names the site, the buyer, the questions, the engines, the competitors and the deliverable. The output is a report you can sell.</p>
+<p><strong>Agent Studio template</strong></p><pre>AGENT: AI Visibility Analyst
+SKILLS: suede-creator-skills (SEO, GEO, AEO)
+HEARTBEAT: every Monday 6am
+TRIGGER: new client added to CRM, or weekly run
+STEPS: check client&#x27;s top 25 buyer questions across AI engines; score mentions vs. 3 competitors; draft fixes for the 5 weakest pages; write the weekly report
+OUTPUT: report attached to the client record in the CRM
+HANDOFF: push when a competitor overtakes the client on a money question</pre>
+<figure><img src="https://jasoncolapietro.github.io/annual-issue-2026/img/01-ai-visibility-analyst-workflow.png" alt="AI Visibility Analyst workflow: You step in only when a competitor pulls ahead"><figcaption>AI Visibility Analyst workflow · trigger, 4 steps, output, handoff</figcaption></figure>
+<p>Suede templates to start from: <a href="https://suedeai.app/templates/ai-visibility-watch">AI Visibility Watch</a> · <a href="https://suedeai.app/templates/seo-studio-ai-visibility-tracking">SEO Studio: AI Visibility Tracking</a> · <a href="https://suedeai.app/templates/seo-studio-client-report">SEO Studio: Client Report</a></p>
+<h4>2. Suede Social Posting</h4>
+<p>The Suede Social Posting skill drafts, designs, adapts and publishes posts for every channel in one pass. It hands X and LinkedIn to Buffer and Instagram and Facebook to Metricool, with images hosted on Vercel first so every platform pulls a clean URL.</p>
+<p><strong>Ways to make money:</strong></p><ol><li><strong>Done-for-you social management.</strong> The buyer wants to show up daily on four platforms without thinking about it. The skill writes a native version for each channel, designs the image and publishes through Buffer and Metricool. One operator can carry dozens of accounts at a flat monthly rate.</li><li><strong>Same-day campaigns from wins.</strong> A new review, a launch or a case study becomes a full cross-channel push within the hour. Speed is the product: the client&#x27;s news goes live while it is still news.</li><li><strong>Feed the audit funnel.</strong> Every post carries one call to action, the free audit. Social stops being a brand expense and becomes the top of the sales pipeline.</li></ol>
+<p><strong>The wrong prompt</strong></p><pre>Write a post about our new feature and put it on all the socials.</pre><p><strong>Why it fails:</strong> one post copied to every platform reads wrong on all of them, and &quot;new feature&quot; gives the skill nothing to say.</p>
+<p><strong>The right prompt</strong></p><pre>Use the Suede Social Posting skill.
+
+News: [client] just cut customer onboarding from 3 days to 20 minutes.
+Audience: operations leads at mid-size companies.
+
+Write native versions for X, LinkedIn, Instagram and Facebook, each leading with the 20-minute number. Design one image built around the stat and host it on Vercel.
+
+Send X and LinkedIn through Buffer, Instagram and Facebook through Metricool, and publish now. Every post ends with the free audit link.</pre><p><strong>Why it works:</strong> it gives the fact, the audience, the hook, the channels, the routing and the call to action.</p>
+<p><strong>Agent Studio template</strong></p><pre>AGENT: Social Desk
+SKILLS: suede-social-posting
+HEARTBEAT: daily 8am
+TRIGGER: new item in the client&#x27;s content queue, or daily run
+STEPS: pick the day&#x27;s topic; write platform-native versions for X, LinkedIn, Instagram, Facebook; design the image; host on Vercel; publish through Buffer and Metricool
+OUTPUT: live posts, links logged to the CRM
+HANDOFF: push for approval only on posts that mention pricing or a named customer</pre>
+<figure><img src="https://jasoncolapietro.github.io/annual-issue-2026/img/02-social-desk-workflow.png" alt="Social Desk workflow: Posts go live daily and only sensitive ones wait"><figcaption>Social Desk workflow · trigger, 4 steps, output, handoff</figcaption></figure>
+<p>Suede templates to start from: <a href="https://suedeai.app/templates/social-media-manager">AI Social Media Manager</a> · <a href="https://suedeai.app/templates/blog-to-social-repurposer">Blog-to-Social Repurposer</a> · <a href="https://suedeai.app/templates/brand-voice-profile">Brand Voice Profile</a></p>
+<h4>3. Suede Code Review and App Delivery</h4>
+<p>The code review and app delivery skills inside Suede Creator Skills read a codebase, flag what blocks a release and walk the app through to the store. They are the skills behind Suede&#x27;s own app launches.</p>
+<p><strong>Ways to make money:</strong></p><ol><li><strong>Fixed-price launch packages.</strong> Founders with a half-built app want a date and a price. The skills review the code, list what blocks release and walk the build through store submission, which makes both numbers predictable.</li><li><strong>Code review retainers.</strong> Small dev shops ship without a senior reviewer. The skills review every pull request, rank issues by severity and open fixes for the simple ones, for a flat monthly fee per repo.</li><li><strong>App Store rescues.</strong> A rejected app arrives with a notice that says what to fix. The skills map each rejection reason to the code, fix it and prepare the resubmission. Bill per rescue.</li></ol>
+<p><strong>The wrong prompt</strong></p><pre>Review my code and tell me if it&#x27;s good.</pre><p><strong>Why it fails:</strong> &quot;good&quot; is not a standard. With no release target and no priorities, the review comes back as a list of style opinions.</p>
+<p><strong>The right prompt</strong></p><pre>Use the Suede code review and app delivery skills on this repo.
+
+Target: App Store submission on Friday.
+
+Review for crashes, data loss, privacy and payment issues first. List blockers by severity with file and line. Open fix PRs for anything under 20 lines.
+
+Then build the release checklist and tell me what is left for a human to decide.</pre><p><strong>Why it works:</strong> it sets the deadline, the priorities, the format and the line between what the agent fixes and what you decide.</p>
+<p><strong>Agent Studio template</strong></p><pre>AGENT: Release Captain
+SKILLS: suede-creator-skills (AI code review, app delivery)
+HEARTBEAT: on every pull request, plus nightly
+TRIGGER: new PR or new client repo connected
+STEPS: review the diff; list blockers by severity; open fix PRs for the easy ones; build the release checklist; prep store listing copy
+OUTPUT: review comments on the PR, checklist in the CRM
+HANDOFF: push when a blocker needs a human decision or the build is ready to submit</pre>
+<figure><img src="https://jasoncolapietro.github.io/annual-issue-2026/img/03-release-captain-workflow.png" alt="Release Captain workflow: Every pull request is reviewed before a human looks"><figcaption>Release Captain workflow · trigger, 5 steps, output, handoff</figcaption></figure>
+<p>Suede templates to start from: <a href="https://suedeai.app/templates/pr-diff-digest">PR Diff Digest</a> · <a href="https://suedeai.app/templates/release-notes-writer">Release Notes Writer</a> · <a href="https://suedeai.app/templates/dependency-bump-risk">Dependency Bump Risk</a></p>
+<h3>Picks 4 to 10: the heavyweights</h3>
+<h4>4. Superpowers</h4>
+<p><a href="https://github.com/obra/superpowers">obra/superpowers</a> · 337,316 stars · 30,114 forks. The most starred skills framework of the year: a full software development method (plan, test first, review) packaged as agent skills.</p>
+<p><strong>Ways to make money:</strong></p><ol><li><strong>Fixed-bid MVP builds.</strong> The method forces a written plan and tests before any code, so scope stops drifting. That is what makes a fixed price safe to quote and a deadline safe to promise.</li><li><strong>Spec to shipped feature.</strong> SaaS founders hand over a one-page spec and get back a tested pull request. Sell it per feature, with the turnaround time on the label.</li><li><strong>Paid workshops.</strong> Dev teams know agents are coming and have no process for them. Teach the plan, test and review loop in a half-day session and leave them with a working setup.</li></ol>
+<p><strong>The wrong prompt</strong></p><pre>Build me a SaaS app for invoicing.</pre><p><strong>Why it fails:</strong> it skips the plan and the tests, which are the whole method. You get a large pile of code nobody has verified.</p>
+<p><strong>The right prompt</strong></p><pre>Use Superpowers.
+
+Feature: recurring invoices for our billing app.
+
+First brainstorm the requirements with me and write the plan. Stop and wait for my approval.
+
+Then write a failing test for each requirement, build until they pass, review your own diff, and open a PR that explains what changed and why.</pre><p><strong>Why it works:</strong> it follows the skill&#x27;s own sequence and puts an approval gate ahead of the code.</p>
+<p><strong>Agent Studio template</strong></p><pre>AGENT: Feature Factory
+SKILLS: superpowers
+HEARTBEAT: on new ticket
+TRIGGER: ticket moved to Ready in the client board
+STEPS: write the plan; write failing tests; build; self-review; open PR with summary
+OUTPUT: PR link logged to the CRM deal
+HANDOFF: push when the PR is ready for client sign-off</pre>
+<figure><img src="https://jasoncolapietro.github.io/annual-issue-2026/img/04-feature-factory-workflow.png" alt="Feature Factory workflow: A ticket marked Ready comes back as a tested PR"><figcaption>Feature Factory workflow · trigger, 5 steps, output, handoff</figcaption></figure>
+<p>Suede templates to start from: <a href="https://suedeai.app/templates/fn-to-testcases">Function-to-Test-Cases</a> · <a href="https://suedeai.app/templates/pr-diff-digest">PR Diff Digest</a></p>
+<h4>5. Anthropic Agent Skills</h4>
+<p><a href="https://github.com/anthropics/skills">anthropics/skills</a> · 207,751 stars · 24,339 forks. Anthropic&#x27;s official skills: Word, Excel, PowerPoint and PDF building, brand guidelines, and the skill-creator that writes new skills.</p>
+<p><strong>Ways to make money:</strong></p><ol><li><strong>Monthly reporting.</strong> Every business owes someone a monthly report. The spreadsheet and slide skills turn raw exports into a branded workbook and deck. Charge per report, per month.</li><li><strong>Custom skills.</strong> The skill-creator turns a company&#x27;s own process, such as how it quotes or onboards, into a skill the whole team can run. Bill per skill built.</li><li><strong>Proposal packets.</strong> Sales teams lose days assembling proposals. The document and PDF skills produce the proposal, the pricing sheet and the contract from one intake form.</li></ol>
+<p><strong>The wrong prompt</strong></p><pre>Make a nice presentation about our Q4 numbers.</pre><p><strong>Why it fails:</strong> no data attached, no audience and no brand. The deck comes back generic and padded with placeholder figures.</p>
+<p><strong>The right prompt</strong></p><pre>Use the xlsx and pptx skills with our brand guidelines. The Q4 sales export is attached.
+
+Build a workbook with revenue by product and month, with live formulas.
+
+Then build an 8-slide board deck: one headline number per slide, a trend chart, and one slide on the two products that missed plan. Export a PDF copy.</pre><p><strong>Why it works:</strong> real data goes in, the skills are named, and every slide has a job.</p>
+<p><strong>Agent Studio template</strong></p><pre>AGENT: Report Desk
+SKILLS: anthropics/skills (xlsx, pptx, pdf, brand-guidelines)
+HEARTBEAT: 1st of each month
+TRIGGER: monthly run, or new data file in the client folder
+STEPS: pull last month&#x27;s numbers; build the spreadsheet; build the branded deck; export PDF
+OUTPUT: files attached to the client record
+HANDOFF: push for a 2-minute review before it emails the client</pre>
+<figure><img src="https://jasoncolapietro.github.io/annual-issue-2026/img/05-report-desk-workflow.png" alt="Report Desk workflow: Monthly reports build themselves from client data"><figcaption>Report Desk workflow · trigger, 4 steps, output, handoff</figcaption></figure>
+<p>Suede templates to start from: <a href="https://suedeai.app/templates/business-briefing">AI Data Analyst</a> · <a href="https://suedeai.app/templates/data-analysis-agent">Data Analysis Agent</a> · <a href="https://suedeai.app/templates/csv-to-xlsx-converter">CSV to XLSX Converter</a></p>
+<h4>6. Taste Skill</h4>
+<p><a href="https://github.com/Leonxlnx/taste-skill">Leonxlnx/taste-skill</a> · 128,970 stars · 8,750 forks. Gives coding agents art direction, reference images and a browser check so pages stop looking AI-generated.</p>
+<p><strong>Ways to make money:</strong></p><ol><li><strong>Premium landing pages.</strong> Buyers pay agency rates for a page that looks art-directed. The skill sets direction from references and checks its own work in a browser, so the hours fall while the price holds.</li><li><strong>Redesign sprints.</strong> A dated site costs a SaaS company trust on every visit. Sell a one-week sprint: new homepage, pricing page and signup flow.</li><li><strong>Niche templates.</strong> Build one strong page for a niche, such as law firms or fitness studios, and sell it many times over.</li></ol>
+<p><strong>The wrong prompt</strong></p><pre>Make my landing page look better and more modern.</pre><p><strong>Why it fails:</strong> &quot;better&quot; and &quot;modern&quot; are how you get the same page every AI tool makes.</p>
+<p><strong>The right prompt</strong></p><pre>Use the taste skill.
+
+Product: a bookkeeping app for freelancers.
+Feel: calm, editorial, lots of white space, one accent color.
+References: three sites attached, with a note on what I like about each.
+
+Set the art direction first and show me. After I approve, build the page, check it in the browser at desktop and mobile widths, and fix what looks off.</pre><p><strong>Why it works:</strong> it supplies references and a feeling, asks for direction before the build, and uses the browser check.</p>
+<p><strong>Agent Studio template</strong></p><pre>AGENT: Page Designer
+SKILLS: taste-skill
+HEARTBEAT: on request
+TRIGGER: new landing page brief in the CRM
+STEPS: gather references; set art direction; build the page; browser-check desktop and mobile; fix
+OUTPUT: preview link on the deal
+HANDOFF: push when the preview is ready for the client</pre>
+<figure><img src="https://jasoncolapietro.github.io/annual-issue-2026/img/06-page-designer-workflow.png" alt="Page Designer workflow: A brief in the CRM becomes a checked preview link"><figcaption>Page Designer workflow · trigger, 5 steps, output, handoff</figcaption></figure>
+<p>Suede templates to start from: <a href="https://suedeai.app/templates/lead-magnet-builder">Lead Magnet Builder</a> · <a href="https://suedeai.app/templates/brand-voice-profile">Brand Voice Profile</a> · <a href="https://agents.suedeai.ai/build/new">blank Studio canvas</a></p>
+<h4>7. Agent Skills by Addy Osmani</h4>
+<p><a href="https://github.com/addyosmani/agent-skills">addyosmani/agent-skills</a> · 124,581 stars · 12,980 forks. Production-grade engineering skills for coding agents: performance, accessibility, testing and code quality.</p>
+<p><strong>Ways to make money:</strong></p><ol><li><strong>Speed fixes with proof.</strong> Slow pages lose sales, and store owners know it. Measure, fix and measure again. The before-and-after numbers are the invoice.</li><li><strong>Accessibility audits and fixes.</strong> Businesses under legal or procurement pressure need the audit and the remediation. Sell both as one package.</li><li><strong>Code health retainer.</strong> Small product teams let tests and quality slide. A monthly pass keeps the codebase healthy for a flat fee.</li></ol>
+<p><strong>The wrong prompt</strong></p><pre>Make my website faster.</pre><p><strong>Why it fails:</strong> no baseline, no target and no pages named, so nobody can prove anything improved.</p>
+<p><strong>The right prompt</strong></p><pre>Use the performance and accessibility skills on [store URL].
+
+Measure the homepage, one product page and checkout on mobile, and report the current scores.
+
+Rank the fixes by load time saved. Fix the top five, open a PR for each, and measure again so I have before and after numbers for the client.</pre><p><strong>Why it works:</strong> it sets a baseline, a scope, a ranking and the proof.</p>
+<p><strong>Agent Studio template</strong></p><pre>AGENT: Performance Engineer
+SKILLS: addyosmani/agent-skills
+HEARTBEAT: weekly
+TRIGGER: weekly run on each retainer site
+STEPS: measure speed and accessibility; rank issues by revenue impact; open fix PRs; re-measure
+OUTPUT: before/after report in the CRM
+HANDOFF: push if a score drops below the agreed floor</pre>
+<figure><img src="https://jasoncolapietro.github.io/annual-issue-2026/img/07-performance-engineer-workflow.png" alt="Performance Engineer workflow: Weekly speed checks end in fixes and proof"><figcaption>Performance Engineer workflow · trigger, 4 steps, output, handoff</figcaption></figure>
+<p>Suede templates to start from: <a href="https://suedeai.app/templates/seo-studio-scheduled-site-audit">SEO Studio: Weekly Site Audit</a> · <a href="https://suedeai.app/templates/seo-fix-technical-patch-writer">SEO Fix: Technical Patch Writer</a> · <a href="https://suedeai.app/templates/site-monitor">Site Monitor</a></p>
+<h4>8. Archify</h4>
+<p><a href="https://github.com/tt-a1i/archify">tt-a1i/archify</a> · 109,633 stars · 7,569 forks. Turns any idea, plan or codebase into an interactive diagram or one-page answer, with ten diagram types and PR walkthroughs.</p>
+<p><strong>Ways to make money:</strong></p><ol><li><strong>Architecture diagnosis reports.</strong> Before a rebuild or an acquisition, someone has to explain how the system works. The skill maps the codebase into an interactive diagram and flags the weak spots. Sell it as a fixed-price report.</li><li><strong>Visual handoffs.</strong> Clients rarely read handoff documents. A walkthrough diagram of what was built is a paid upgrade on every project.</li><li><strong>Proposal diagrams.</strong> A one-page picture of the plan closes faster than ten pages of text. Add one to every proposal.</li></ol>
+<p><strong>The wrong prompt</strong></p><pre>Draw a diagram of my app.</pre><p><strong>Why it fails:</strong> no audience and no question to answer. You get boxes and arrows for everything and insight into nothing.</p>
+<p><strong>The right prompt</strong></p><pre>Use Archify on this repo.
+
+Audience: a non-technical buyer doing due diligence.
+
+Build an architecture diagram showing the main services, the data stores and every outside dependency. Run the architecture diagnosis and mark the three biggest risks on the diagram.
+
+Then give me the one-page answer to this question: what breaks if the payments service goes down?</pre><p><strong>Why it works:</strong> it names the reader, the diagram, the risks and the one question the page must answer.</p>
+<p><strong>Agent Studio template</strong></p><pre>AGENT: Diagram Desk
+SKILLS: archify
+HEARTBEAT: on request
+TRIGGER: new repo or proposal attached to a deal
+STEPS: map the system; run architecture diagnosis; build the one-page answer
+OUTPUT: diagram link on the deal
+HANDOFF: push when ready to send</pre>
+<figure><img src="https://jasoncolapietro.github.io/annual-issue-2026/img/08-diagram-desk-workflow.png" alt="Diagram Desk workflow: A repo or proposal becomes a one-page diagram"><figcaption>Diagram Desk workflow · trigger, 3 steps, output, handoff</figcaption></figure>
+<p>Suede templates to start from: <a href="https://suedeai.app/templates/api-docs-generator">API Docs Generator</a> · <a href="https://suedeai.app/templates/decision-memo-builder">Decision Memo Builder</a></p>
+<h4>9. Career-Ops</h4>
+<p><a href="https://github.com/career-ops-hq/career-ops">career-ops-hq/career-ops</a> · 88,282 stars · 16,056 forks. An AI job search agent: scans boards, scores each job against a CV, tailors the resume and cover letter, and tracks applications. The person still presses Submit.</p>
+<p><strong>Ways to make money:</strong></p><ol><li><strong>Job search concierge.</strong> Professionals between roles pay for speed and focus. The agent scans boards daily, scores each job against the CV and prepares tailored applications. The client reviews and submits.</li><li><strong>Outplacement packages.</strong> Companies running layoffs buy support for departing staff. Offer it per person, for a set number of weeks.</li><li><strong>Coach bundles.</strong> Career coaches resell resume tailoring and interview prep under their own name while you run the engine.</li></ol>
+<p><strong>The wrong prompt</strong></p><pre>Apply to every marketing job you can find for me.</pre><p><strong>Why it fails:</strong> mass applying is the opposite of what the tool does. It scores and tailors, and the person presses Submit.</p>
+<p><strong>The right prompt</strong></p><pre>Use Career-Ops. My CV is attached.
+
+Target: senior product marketing roles, remote or Miami, at B2B software companies.
+
+Scan the boards, score each job 1 to 5 against my CV, and explain each score in one line. For every 4 and 5, tailor my resume and write a cover letter. Add them all to the tracker.
+
+I will review and submit each one myself.</pre><p><strong>Why it works:</strong> a clear target, a quality filter, and the human keeps the final click.</p>
+<p><strong>Agent Studio template</strong></p><pre>AGENT: Job Search Concierge
+SKILLS: career-ops
+HEARTBEAT: daily 7am
+TRIGGER: daily run per client
+STEPS: scan boards; score each job 1 to 5; tailor resume and cover letter for 4s and 5s; update the tracker
+OUTPUT: shortlist and drafts in the client&#x27;s CRM record
+HANDOFF: push the client to review and submit</pre>
+<figure><img src="https://jasoncolapietro.github.io/annual-issue-2026/img/09-job-search-concierge-workflow.png" alt="Job Search Concierge workflow: The agent prepares and the client presses Submit"><figcaption>Job Search Concierge workflow · trigger, 4 steps, output, handoff</figcaption></figure>
+<p>Suede template to start from: <a href="https://suedeai.app/templates/resume-jd-screen">Resume vs JD Screener</a></p>
+<h4>10. OpenMontage</h4>
+<p><a href="https://github.com/OpenMontageInc/OpenMontage">OpenMontageInc/OpenMontage</a> · 87,405 stars · 11,988 forks. An open-source agentic video studio: 12 production pipelines and 700+ skill files.</p>
+<p><strong>Ways to make money:</strong></p><ol><li><strong>Short-form video packages.</strong> Brands want a steady stream of short videos and have no editor. Sell a fixed number per month.</li><li><strong>Repurposing.</strong> Every blog post and podcast a client already owns becomes a video series. The content is already paid for, so you sell the conversion.</li><li><strong>Onboarding explainers.</strong> SaaS companies need product walkthroughs for new users. Price them per video.</li></ol>
+<p><strong>The wrong prompt</strong></p><pre>Make a viral video about our product.</pre><p><strong>Why it fails:</strong> &quot;viral&quot; is not a brief. There is no script, format, length or platform.</p>
+<p><strong>The right prompt</strong></p><pre>Use OpenMontage. Source: the attached blog post on cutting churn.
+
+Make three vertical videos, 30 to 45 seconds each, one idea per video. Open each with the most surprising number in the post. Add burned-in captions and our logo on the last frame.
+
+Export vertical for Instagram and TikTok and wide for YouTube. Show me the three scripts before you produce anything.</pre><p><strong>Why it works:</strong> it gives the source, the format, the hook, the exports and a script check before production.</p>
+<p><strong>Agent Studio template</strong></p><pre>AGENT: Video Studio
+SKILLS: OpenMontage
+HEARTBEAT: Mon, Wed, Fri
+TRIGGER: new script or article in the content queue
+STEPS: write script; pick pipeline; produce; caption; export vertical and wide
+OUTPUT: videos queued in Metricool
+HANDOFF: push for approval before publish</pre>
+<figure><img src="https://jasoncolapietro.github.io/annual-issue-2026/img/10-video-studio-workflow.png" alt="Video Studio workflow: Scripts turn into captioned videos three days a week"><figcaption>Video Studio workflow · trigger, 5 steps, output, handoff</figcaption></figure>
+<p>Suede templates to start from: <a href="https://suedeai.app/templates/transcript-to-social-pack">Transcript-to-Social Pack</a> · <a href="https://suedeai.app/templates/blog-to-social-repurposer">Blog-to-Social Repurposer</a></p>
+<h3>Picks 11 to 18: the money savers and the workhorses</h3>
+<h4>11. Cloudflare Security Audit Skill</h4>
+<p><a href="https://github.com/cloudflare/security-audit-skill">cloudflare/security-audit-skill</a> · 87,006 stars · 6,374 forks. A multi-phase security audit for coding agents, with each finding independently verified.</p>
+<p><strong>Ways to make money:</strong></p><ol><li><strong>Pre-launch audits.</strong> Startups need proof of a security review before a launch or a large customer deal. Sell it at a fixed price with a fast turnaround.</li><li><strong>Quarterly audits for agencies.</strong> Agencies that host client sites carry the risk for all of them. A quarterly audit across every site is an easy recurring line.</li><li><strong>Delivery upsell.</strong> Add an audit to every app launch package. The client is already paying to ship, and nobody wants to ship a breach.</li></ol>
+<p><strong>The wrong prompt</strong></p><pre>Check if my app is secure.</pre><p><strong>Why it fails:</strong> a yes or no on security is worthless. With no scope you get a shallow scan and false comfort.</p>
+<p><strong>The right prompt</strong></p><pre>Use the security audit skill on this repo.
+
+Scope: authentication, payments, file uploads and the admin panel.
+
+Run every phase and verify each finding independently before you report it. For each confirmed issue give the severity, the file and line, the risk in one sentence, and the fix.
+
+Finish with a one-page summary I can hand to the client.</pre><p><strong>Why it works:</strong> it sets the scope, demands verified findings and asks for a report in a client-ready shape.</p>
+<p><strong>Agent Studio template</strong></p><pre>AGENT: Security Auditor
+SKILLS: security-audit-skill
+HEARTBEAT: quarterly, plus before every release
+TRIGGER: release tag or quarterly run
+STEPS: run all audit phases; verify each finding; rank by severity; draft fixes
+OUTPUT: audit report in the CRM
+HANDOFF: push immediately on any critical finding</pre>
+<figure><img src="https://jasoncolapietro.github.io/annual-issue-2026/img/11-security-auditor-workflow.png" alt="Security Auditor workflow: Critical findings reach you the moment they appear"><figcaption>Security Auditor workflow · trigger, 4 steps, output, handoff</figcaption></figure>
+<p>Suede templates to start from: <a href="https://suedeai.app/templates/dependency-bump-risk">Dependency Bump Risk</a> · <a href="https://suedeai.app/templates/privacy-policy-gap-check">Privacy Policy Gap Check</a> · <a href="https://suedeai.app/templates/vendor-risk-read">Vendor Risk Read</a></p>
+<h4>12. last30days</h4>
+<p><a href="https://github.com/mvanhorn/last30days-skill">mvanhorn/last30days-skill</a> · 84,122 stars · 7,611 forks. Researches any topic across Reddit, X, YouTube, TikTok, Hacker News, Polymarket and 15+ more sources.</p>
+<p><strong>Ways to make money:</strong></p><ol><li><strong>Weekly market intel brief.</strong> Founders and investors pay to know what their market said this week. The skill reads the forums and feeds they have no time for and returns the themes.</li><li><strong>Content ideas that are already hot.</strong> It finds the topics heating up on Reddit and X before the client posts, so every post rides a conversation that already exists.</li><li><strong>Competitor watch.</strong> It surfaces the complaints people post about rival products. Each complaint is a sales angle.</li></ol>
+<p><strong>The wrong prompt</strong></p><pre>What&#x27;s trending?</pre><p><strong>Why it fails:</strong> trending where, and for whom? With no topic the answer is trivia.</p>
+<p><strong>The right prompt</strong></p><pre>Use last30days.
+
+Topic: AI receptionists for small businesses.
+
+Research the last 30 days across Reddit, X, YouTube and Hacker News. Give me the five themes people keep raising, the top complaints about current products with links, and five content angles that answer those complaints.
+
+Cite a source for every claim.</pre><p><strong>Why it works:</strong> one topic, named sources, three deliverables and citations.</p>
+<p><strong>Agent Studio template</strong></p><pre>AGENT: Trend Scout
+SKILLS: last30days-skill
+HEARTBEAT: every Sunday 6pm
+TRIGGER: weekly run per client topic
+STEPS: research the last 30 days; cluster themes; pick 5 content angles; note competitor complaints
+OUTPUT: brief in the CRM, angles pushed to the Social Desk queue
+HANDOFF: push when a competitor has a public crisis</pre>
+<figure><img src="https://jasoncolapietro.github.io/annual-issue-2026/img/12-trend-scout-workflow.png" alt="Trend Scout workflow: Sunday research feeds the week of content"><figcaption>Trend Scout workflow · trigger, 4 steps, output, handoff</figcaption></figure>
+<p>Suede templates to start from: <a href="https://suedeai.app/templates/daily-research-digest">Daily Research Digest</a> · <a href="https://suedeai.app/templates/deep-research-agent">Deep Research Agent</a> · <a href="https://suedeai.app/templates/competitor-tracker">Competitor Tracker</a></p>
+<h4>13. Headroom</h4>
+<p><a href="https://github.com/headroomlabs-ai/headroom">headroomlabs-ai/headroom</a> · 82,033 stars · 6,494 forks. Compresses tool outputs, logs and files before they reach the model: 20% fewer tokens for coding agents and 60 to 95% fewer for JSON.</p>
+<p><strong>Ways to make money:</strong></p><ol><li><strong>Keep the margin on your own agents.</strong> Every agent you run pays for tokens. Compressing tool output drops the cost while your price to the client stays the same.</li><li><strong>AI cost audits.</strong> Companies with a growing API bill want to know where it goes. Route their traffic through Headroom, show the savings and charge a flat fee or a share.</li><li><strong>Win on price.</strong> Lower costs let you quote under competitors and still earn more per job.</li></ol>
+<p><strong>The wrong prompt</strong></p><pre>Make my AI cheaper.</pre><p><strong>Why it fails:</strong> it treats infrastructure like a chat request. Headroom sits in the path of your calls, so it has to be installed and measured.</p>
+<p><strong>The right prompt</strong></p><pre>Set up Headroom as a proxy in front of our three agents.
+
+Log token counts before and after compression for one week. Report savings per agent and per tool.
+
+Flag every case where a compressed run gives a different answer from the uncompressed one, so we can confirm quality held.</pre><p><strong>Why it works:</strong> it installs the tool where it belongs, measures the savings and checks that answers stayed the same.</p>
+<p><strong>Agent Studio template</strong></p><pre>AGENT: Cost Controller
+SKILLS: headroom (proxy mode)
+HEARTBEAT: always on; report weekly
+TRIGGER: every agent call routes through it
+STEPS: compress tool output; log tokens saved per agent; total the weekly savings
+OUTPUT: savings report in the CRM
+HANDOFF: push if any agent&#x27;s spend jumps 25% week over week</pre>
+<figure><img src="https://jasoncolapietro.github.io/annual-issue-2026/img/13-cost-controller-workflow.png" alt="Cost Controller workflow: Every agent call is compressed and counted"><figcaption>Cost Controller workflow · trigger, 3 steps, output, handoff</figcaption></figure>
+<p>Suede templates to start from: <a href="https://suedeai.app/templates/uptime-anomaly-report-writer">Uptime and Anomaly Report Writer</a> · <a href="https://suedeai.app/templates/daily-ops-digest">Daily Ops Digest</a></p>
+<h4>14. Humanizer</h4>
+<p><a href="https://github.com/blader/humanizer">blader/humanizer</a> · 80,332 stars · 6,378 forks. Strips the signs of AI writing from text so it reads like a person wrote it.</p>
+<p><strong>Ways to make money:</strong></p><ol><li><strong>Editing passes.</strong> Businesses now draft everything with AI and it shows. Sell a cleanup pass per piece, or monthly for a content team.</li><li><strong>Outbound email.</strong> Sales emails that sound like a person get answered. Run every sequence through the skill before it sends.</li><li><strong>Website copy.</strong> Clean a client&#x27;s site copy before launch so it sounds like the company and not like every other site.</li></ol>
+<p><strong>The wrong prompt</strong></p><pre>Make this sound human so it passes AI detectors.</pre><p><strong>Why it fails:</strong> chasing a detector score wrecks the writing. The job is copy that reads well to a person.</p>
+<p><strong>The right prompt</strong></p><pre>Use Humanizer on this draft.
+
+Voice: direct, plain, a little dry, like the two sample emails attached.
+
+Remove filler openers, stacked adjectives and summary endings. Keep every fact, number and name exactly as written.
+
+Show me the edit and a short list of what you changed.</pre><p><strong>Why it works:</strong> it supplies a voice to match, names what to cut and protects the facts.</p>
+<p><strong>Agent Studio template</strong></p><pre>AGENT: Copy Editor
+SKILLS: humanizer
+HEARTBEAT: on every draft
+TRIGGER: any draft marked Ready for edit
+STEPS: remove AI tells; match the client&#x27;s voice; keep facts unchanged
+OUTPUT: clean draft back to the queue
+HANDOFF: none; runs silent</pre>
+<figure><img src="https://jasoncolapietro.github.io/annual-issue-2026/img/14-copy-editor-workflow.png" alt="Copy Editor workflow: Every draft gets a silent cleanup pass"><figcaption>Copy Editor workflow · trigger, 3 steps, output, no handoff</figcaption></figure>
+<p>Suede template to start from: <a href="https://suedeai.app/templates/brand-voice-profile">Brand Voice Profile</a></p>
+<h4>15. Claude Plugins Official</h4>
+<p><a href="https://github.com/anthropics/claude-plugins-official">anthropics/claude-plugins-official</a> · 49,813 stars · 5,288 forks. Anthropic&#x27;s managed directory of vetted Claude Code plugins.</p>
+<p><strong>Ways to make money:</strong></p><ol><li><strong>Setup and training.</strong> Companies want agents working and have no idea which plugins to trust. Install a vetted stack matched to their work and sell the training with it.</li><li><strong>Get listed.</strong> A plugin in the official directory is found by the people already looking. Build one around your service and let it bring leads.</li><li><strong>Internal marketplaces.</strong> Larger companies want an approved plugin list of their own. Build it, then charge for upkeep.</li></ol>
+<p><strong>The wrong prompt</strong></p><pre>Install all the best plugins.</pre><p><strong>Why it fails:</strong> more plugins means more noise and more cost. There is no job to match them to.</p>
+<p><strong>The right prompt</strong></p><pre>Here is how our 6-person agency works: [notes].
+
+From the official plugin directory, pick the smallest set that covers code review, client reporting and deployment. For each pick, say what job it does for us and what it replaces.
+
+Install them, then write a one-page team guide with one example for each.</pre><p><strong>Why it works:</strong> it starts from the work, asks for the smallest set and ends with a guide the team will use.</p>
+<p><strong>Agent Studio template</strong></p><pre>AGENT: Stack Installer
+SKILLS: claude-plugins-official
+HEARTBEAT: on new client
+TRIGGER: onboarding deal moves to Won
+STEPS: interview notes to needs list; pick plugins; install; write a one-page guide
+OUTPUT: guide and install log in the CRM
+HANDOFF: push to book the training call</pre>
+<figure><img src="https://jasoncolapietro.github.io/annual-issue-2026/img/15-stack-installer-workflow.png" alt="Stack Installer workflow: A won deal triggers the full plugin setup"><figcaption>Stack Installer workflow · trigger, 4 steps, output, handoff</figcaption></figure>
+<p>Suede templates to start from: <a href="https://suedeai.app/templates/meeting-notes-to-action-items">Meeting Notes to Action Items</a> · <a href="https://agents.suedeai.ai/build/new">blank Studio canvas</a></p>
+<h4>16. Playwright MCP</h4>
+<p><a href="https://github.com/microsoft/playwright-mcp">microsoft/playwright-mcp</a> · 40,991 stars · 3,597 forks. Lets an agent drive a real browser: click, fill forms, test and read pages.</p>
+<p><strong>Ways to make money:</strong></p><ol><li><strong>QA after every deploy.</strong> Client sites break quietly after updates. The agent runs the key flows in a real browser after each deploy and reports failures. Sell it monthly per site.</li><li><strong>Portal data entry.</strong> Staff retype the same data into supplier and government portals that have no API. The agent does it in the browser. Bill per run or monthly.</li><li><strong>Checkout tests.</strong> A broken checkout loses money every hour it stays broken. Daily tests catch it the same day.</li></ol>
+<p><strong>The wrong prompt</strong></p><pre>Test my website.</pre><p><strong>Why it fails:</strong> no flows and no definition of a pass, so the agent clicks around and reports that the site loads.</p>
+<p><strong>The right prompt</strong></p><pre>Use Playwright on [store URL].
+
+Run three flows on desktop and mobile: sign up with a new email, add two items and check out with the test card, and submit the contact form.
+
+A flow passes only if its confirmation page loads. On any failure, screenshot the step, copy the console error and write the bug report.</pre><p><strong>Why it works:</strong> named flows, a pass condition and a failure routine.</p>
+<p><strong>Agent Studio template</strong></p><pre>AGENT: QA Bot
+SKILLS: playwright-mcp
+HEARTBEAT: after every deploy, plus daily
+TRIGGER: deploy webhook
+STEPS: run signup, checkout and contact form; screenshot failures; file the bug
+OUTPUT: test log in the CRM
+HANDOFF: push the moment checkout fails</pre>
+<figure><img src="https://jasoncolapietro.github.io/annual-issue-2026/img/16-qa-bot-workflow.png" alt="QA Bot workflow: A failed checkout reaches you the moment it breaks"><figcaption>QA Bot workflow · trigger, 3 steps, output, handoff</figcaption></figure>
+<p>Suede templates to start from: <a href="https://suedeai.app/templates/site-monitor">Site Monitor</a> · <a href="https://suedeai.app/templates/shopify-store-health-audit">Shopify Store Health Audit</a></p>
+<h4>17. GitHub MCP Server</h4>
+<p><a href="https://github.com/github/github-mcp-server">github/github-mcp-server</a> · 35,253 stars · 5,544 forks. GitHub&#x27;s official server for agents to read, triage and act on repos, issues and PRs.</p>
+<p><strong>Ways to make money:</strong></p><ol><li><strong>Issue triage.</strong> Open-source and SaaS teams drown in issues. The agent labels, ranks and links duplicates every morning. Sell it monthly per repo.</li><li><strong>Release notes.</strong> Nobody likes writing changelogs. The agent drafts them from merged pull requests in language customers understand.</li><li><strong>Dev-shop reporting.</strong> Agency owners want to know what shipped this week without reading commits. Send them a weekly summary per client.</li></ol>
+<p><strong>The wrong prompt</strong></p><pre>Clean up my GitHub.</pre><p><strong>Why it fails:</strong> vague and risky. An agent with repo access and no rules will close things you wanted open.</p>
+<p><strong>The right prompt</strong></p><pre>Using the GitHub server on [repo]:
+
+Label every open issue as bug, feature or question. Mark duplicates and link the original, but do not close anything. List the 10 oldest bugs with no reply.
+
+Then draft release notes from PRs merged since the last tag, grouped as new, fixed and changed, in plain English for customers.</pre><p><strong>Why it works:</strong> specific actions, one firm limit and a finished deliverable.</p>
+<p><strong>Agent Studio template</strong></p><pre>AGENT: Repo Manager
+SKILLS: github-mcp-server
+HEARTBEAT: daily 9am
+TRIGGER: new issues or merged PRs
+STEPS: label and prioritize issues; close duplicates; draft release notes
+OUTPUT: daily summary in the CRM
+HANDOFF: push on any issue labeled urgent</pre>
+<figure><img src="https://jasoncolapietro.github.io/annual-issue-2026/img/17-repo-manager-workflow.png" alt="Repo Manager workflow: Issues are sorted and release notes drafted daily"><figcaption>Repo Manager workflow · trigger, 3 steps, output, handoff</figcaption></figure>
+<p>Suede templates to start from: <a href="https://suedeai.app/templates/release-notes-writer">Release Notes Writer</a> · <a href="https://suedeai.app/templates/pr-diff-digest">PR Diff Digest</a> · <a href="https://suedeai.app/templates/stacktrace-triage">Stack-Trace Triage</a></p>
+<h4>18. Unslop</h4>
+<p><a href="https://github.com/heydamir/unslop">heydamir/unslop</a> · 29,843 stars · 2,008 forks. Turns vibe-coded, AI-looking UI into a designed interface.</p>
+<p><strong>Ways to make money:</strong></p><ol><li><strong>Polish packages.</strong> Founders who built with AI have a working product that looks generated. Sell a fixed-price pass that makes it look designed.</li><li><strong>Pair it with app delivery.</strong> A polished interface gives a rescued app its best shot at approval and at keeping the users it wins. Polish first, then submit.</li><li><strong>Redesign upsell.</strong> Every audit client with a dated product is a candidate. Show one screen redone and the rest sells itself.</li></ol>
+<p><strong>The wrong prompt</strong></p><pre>Make my app not look AI-generated.</pre><p><strong>Why it fails:</strong> it names the problem and gives no direction for the cure.</p>
+<p><strong>The right prompt</strong></p><pre>Use Unslop on this app. It is a habit tracker for busy parents: warm, simple, friendly.
+
+Audit every screen and list what makes it look generated. Propose one design system covering type scale, spacing, color and components.
+
+After I approve it, apply it to every screen and give me before and after screenshots.</pre><p><strong>Why it works:</strong> it defines the user and the feeling, gets a system approved first and ends with proof.</p>
+<p><strong>Agent Studio template</strong></p><pre>AGENT: UI Polisher
+SKILLS: unslop
+HEARTBEAT: on request
+TRIGGER: repo tagged polish in the CRM
+STEPS: audit screens; apply a design system; fix spacing, type and color; screenshot before and after
+OUTPUT: PR plus before/after images on the deal
+HANDOFF: push when ready for the client</pre>
+<figure><img src="https://jasoncolapietro.github.io/annual-issue-2026/img/18-ui-polisher-workflow.png" alt="UI Polisher workflow: A tagged repo comes back with a designed interface"><figcaption>UI Polisher workflow · trigger, 4 steps, output, handoff</figcaption></figure>
+<p>Start in Suede Agent Studio: <a href="https://agents.suedeai.ai/build/new">blank Studio canvas</a> · <a href="https://suedeai.app/templates">all 128 templates</a></p>
+<h3>Picks 19 to 25: growth and pipeline</h3>
+<h4>19. n8n MCP</h4>
+<p><a href="https://github.com/czlonkowski/n8n-mcp">czlonkowski/n8n-mcp</a> · 23,379 stars · 3,681 forks. Lets Claude, ChatGPT and Cursor build, debug and run n8n workflows.</p>
+<p><strong>Ways to make money:</strong></p><ol><li><strong>Workflow builds.</strong> Small businesses run on copy and paste between apps. Build the workflow that removes one of those jobs and charge per workflow.</li><li><strong>Automation upkeep.</strong> Workflows break when an app changes. The agent can read the error, debug the flow and repair it. Sell that as a monthly plan.</li><li><strong>Speed-to-lead.</strong> The business that answers a lead first has the edge. Wire every form fill to a call or text inside a minute and sell it as a booked-appointments system.</li></ol>
+<p><strong>The wrong prompt</strong></p><pre>Automate my business.</pre><p><strong>Why it fails:</strong> a business is hundreds of processes. With no trigger and no steps there is nothing to build.</p>
+<p><strong>The right prompt</strong></p><pre>Use n8n-mcp to build one workflow.
+
+Trigger: a new submission on our website contact form.
+
+Steps: add the lead to the CRM, send a text within 60 seconds with a booking link, and if nobody books in 24 hours, send one follow-up email.
+
+Run it end to end with test data, show me each step&#x27;s output, and tell me what happens if the CRM is down.</pre><p><strong>Why it works:</strong> one workflow, one trigger, clear steps, a test run and a failure plan.</p>
+<p><strong>Agent Studio template</strong></p><pre>AGENT: Speed-to-Lead
+SKILLS: n8n-mcp
+HEARTBEAT: always on
+TRIGGER: new lead from any form, ad or inbox
+STEPS: enrich the lead; call or text within 60 seconds; qualify; book on the calendar
+OUTPUT: lead and booking in the CRM
+HANDOFF: push to a salesperson the moment a lead asks for a human</pre>
+<figure><img src="https://jasoncolapietro.github.io/annual-issue-2026/img/19-speed-to-lead-workflow.png" alt="Speed-to-Lead workflow: Every new lead gets a reply inside 60 seconds"><figcaption>Speed-to-Lead workflow · trigger, 4 steps, output, handoff</figcaption></figure>
+<p>Suede templates to start from: <a href="https://suedeai.app/templates/inside-salesperson">AI Inside Salesperson</a> · <a href="https://suedeai.app/templates/lead-qualifier">Lead Qualifier</a> · <a href="https://suedeai.app/templates/appointment-reminder">Appointment Reminder &amp; Follow-up</a></p>
+<h4>20. Apify MCP Server</h4>
+<p><a href="https://github.com/apify/apify-mcp-server">apify/apify-mcp-server</a> · 20,654 stars · 545 forks. Gives agents data from social media, search engines, maps and sites through thousands of ready-made scrapers.</p>
+<p><strong>Ways to make money:</strong></p><ol><li><strong>Lead lists.</strong> Sales teams buy lists that match a niche and a city exactly. Build them from maps and public directories and sell per list or per lead.</li><li><strong>Price and review monitoring.</strong> Ecommerce brands need to know when a rival drops a price or collects a run of bad reviews. Deliver a weekly watch report.</li><li><strong>Prospecting for your own offer.</strong> Pull businesses in a category, check which ones are missing from AI answers, and you have a list of people who need the audit.</li></ol>
+<p><strong>The wrong prompt</strong></p><pre>Scrape me a bunch of leads.</pre><p><strong>Why it fails:</strong> no niche, no place, no fields and no count. You get a messy file nobody can call from.</p>
+<p><strong>The right prompt</strong></p><pre>Use Apify.
+
+Find independent accounting firms in Florida with 5 to 50 staff, using maps and public directories. For each one: name, website, city, listed business phone and email, review count.
+
+Remove duplicates and franchises. Score each 1 to 5 on fit for an AI visibility audit. Give me the top 100 as a CSV.
+
+Use only publicly listed business contact details.</pre><p><strong>Why it works:</strong> it defines the niche, the fields, the cleanup, the scoring and the file.</p>
+<p><strong>Agent Studio template</strong></p><pre>AGENT: List Builder
+SKILLS: apify-mcp-server
+HEARTBEAT: weekly
+TRIGGER: new target niche added in the CRM
+STEPS: pull businesses from maps and directories; dedupe; score by fit; add contact info
+OUTPUT: new leads in the CRM pipeline
+HANDOFF: push when a list over 100 is ready for outreach</pre>
+<figure><img src="https://jasoncolapietro.github.io/annual-issue-2026/img/20-list-builder-workflow.png" alt="List Builder workflow: A new niche in the CRM becomes a scored lead list"><figcaption>List Builder workflow · trigger, 4 steps, output, handoff</figcaption></figure>
+<p>Suede templates to start from: <a href="https://suedeai.app/templates/ai-visibility-prospector">AI Visibility Prospector</a> · <a href="https://suedeai.app/templates/lead-enrichment-agent">Lead Enrichment Agent</a> · <a href="https://suedeai.app/templates/cold-outreach-sequencer">Cold Outreach Sequencer</a></p>
+<h4>21. Instagram Agent Skill</h4>
+<p><a href="https://github.com/Jakeschincariol/instagram-agent-skill">Jakeschincariol/instagram-agent-skill</a> · 13,207 stars · 2,072 forks. Thirteen skills that run an Instagram account, with Reels built off 26 scored hook formulas.</p>
+<p><strong>Ways to make money:</strong></p><ol><li><strong>Growth management.</strong> Creators and brands pay monthly for an account that posts daily and grows. The skills handle hooks, scripts and captions.</li><li><strong>Reels as a lead channel.</strong> For a service business the goal is inquiries, and followers are a side effect. Every Reel ends with one clear next step.</li><li><strong>Launch campaigns.</strong> A product drop needs a countdown, a reveal and a follow-up. Sell the full sequence as a package.</li></ol>
+<p><strong>The wrong prompt</strong></p><pre>Write some Instagram posts for my business.</pre><p><strong>Why it fails:</strong> no audience, no goal and no format. It also ignores the scored hook formulas, which are the point of the skill.</p>
+<p><strong>The right prompt</strong></p><pre>Use the Instagram agent skill.
+
+Account: an online course teaching Excel to finance teams.
+Goal: course signups, with followers second.
+
+Give me five Reel ideas built on your hook formulas, with the score for each. Write full scripts for the top two, with on-screen text and a caption that ends with one call to action.
+
+Tell me what to measure after 7 days.</pre><p><strong>Why it works:</strong> it sets the goal, uses the scoring and asks for a way to judge results.</p>
+<p><strong>Agent Studio template</strong></p><pre>AGENT: Reels Producer
+SKILLS: instagram-agent-skill
+HEARTBEAT: daily
+TRIGGER: daily run per account
+STEPS: pick a scored hook; write the Reel; write the caption; host assets on Vercel; schedule
+OUTPUT: post queued in Metricool
+HANDOFF: push weekly with the top and bottom performer</pre>
+<figure><img src="https://jasoncolapietro.github.io/annual-issue-2026/img/21-reels-producer-workflow.png" alt="Reels Producer workflow: A Reel is written and scheduled every day"><figcaption>Reels Producer workflow · trigger, 5 steps, output, handoff</figcaption></figure>
+<p>Suede templates to start from: <a href="https://suedeai.app/templates/social-media-manager">AI Social Media Manager</a> · <a href="https://suedeai.app/templates/transcript-to-social-pack">Transcript-to-Social Pack</a></p>
+<h4>22. Open SEO MCP Claude Skills</h4>
+<p><a href="https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills">Ryze-AI-Adgent/open-seo-mcp-claude-skills</a> · 11,783 stars · 421 forks. Skills for SEO audits, keyword research, rank tracking and AI referral analysis.</p>
+<p><strong>Ways to make money:</strong></p><ol><li><strong>Prove the value of GEO.</strong> Clients ask whether AI search sends real visitors. The AI referral analysis shows which pages get traffic from AI assistants, which makes the retainer easy to renew.</li><li><strong>Keyword research sprints.</strong> New sites need a plan before they need content. Sell a one-week sprint that ends with a prioritized keyword map.</li><li><strong>Monthly rank reports.</strong> A low-touch retainer: the agent tracks positions and flags the moves that matter.</li></ol>
+<p><strong>The wrong prompt</strong></p><pre>Give me keywords for my site.</pre><p><strong>Why it fails:</strong> a keyword list with no data behind it and no pages attached is a guess.</p>
+<p><strong>The right prompt</strong></p><pre>Use the SEO skills on [site].
+
+Pull our current rankings and our AI referral visits for the last 90 days. Show which pages get traffic from AI assistants and which rank on page two for buying-intent keywords.
+
+Give me the 10 keywords where a small push moves us to page one, with the page to improve for each.</pre><p><strong>Why it works:</strong> it starts from real data and ends with ten specific moves.</p>
+<p><strong>Agent Studio template</strong></p><pre>AGENT: Rank Tracker
+SKILLS: open-seo-mcp-claude-skills
+HEARTBEAT: weekly
+TRIGGER: weekly run per client site
+STEPS: pull rankings; pull AI referral visits; compare to last week; list next fixes
+OUTPUT: report in the CRM, fixes sent to the AI Visibility Analyst
+HANDOFF: push on any drop of 5+ positions on a money keyword</pre>
+<figure><img src="https://jasoncolapietro.github.io/annual-issue-2026/img/22-rank-tracker-workflow.png" alt="Rank Tracker workflow: Rank drops on money keywords trigger an alert"><figcaption>Rank Tracker workflow · trigger, 4 steps, output, handoff</figcaption></figure>
+<p>Suede templates to start from: <a href="https://suedeai.app/templates/seo-studio-rank-watch">SEO Studio: Weekly Rank Watch</a> · <a href="https://suedeai.app/templates/seo-studio-ai-visibility-tracking">SEO Studio: AI Visibility Tracking</a> · <a href="https://suedeai.app/templates/ai-citation-gap-tracker">AI Citation Gap Tracker</a></p>
+<h4>23. YouTube Agent Skill</h4>
+<p><a href="https://github.com/Jakeschincariol/youtube-agent-skill">Jakeschincariol/youtube-agent-skill</a> · 9,927 stars · 2,643 forks. Eleven skills that run a YouTube channel, with scripts built off 21 scored hook formulas.</p>
+<p><strong>Ways to make money:</strong></p><ol><li><strong>Faceless channel management.</strong> Brands and founders want a channel without being on camera. The skills cover topic, script, title and description. Sell it monthly.</li><li><strong>Script packages for creators.</strong> Plenty of creators love filming and hate writing. Deliver a ready-to-record script every week.</li><li><strong>Repurposing.</strong> A webinar or podcast becomes a weekly channel when each episode is cut into focused videos with new hooks.</li></ol>
+<p><strong>The wrong prompt</strong></p><pre>Write a YouTube script about AI.</pre><p><strong>Why it fails:</strong> the topic is the size of an industry, and there is no viewer in mind.</p>
+<p><strong>The right prompt</strong></p><pre>Use the YouTube agent skill.
+
+Channel: practical AI for small business owners.
+Topic: how to answer every lead in under a minute.
+
+Give me five hooks from your formulas with scores. Write an 8-minute script on the best one, with a change of pace every 60 seconds.
+
+Add three title options, a description and a thumbnail brief.</pre><p><strong>Why it works:</strong> one viewer, one topic, scored hooks and the full package around the script.</p>
+<p><strong>Agent Studio template</strong></p><pre>AGENT: Channel Manager
+SKILLS: youtube-agent-skill
+HEARTBEAT: weekly
+TRIGGER: new topic from the Trend Scout
+STEPS: score hooks; write script; write title and description; draft thumbnail brief
+OUTPUT: package in the CRM for recording or the Video Studio
+HANDOFF: push when the script is ready to record</pre>
+<figure><img src="https://jasoncolapietro.github.io/annual-issue-2026/img/23-channel-manager-workflow.png" alt="Channel Manager workflow: Trend Scout topics become ready-to-record scripts"><figcaption>Channel Manager workflow · trigger, 4 steps, output, handoff</figcaption></figure>
+<p>Suede templates to start from: <a href="https://suedeai.app/templates/hub-and-spoke-drafter">Hub-and-Spoke Drafter</a> · <a href="https://suedeai.app/templates/transcript-to-social-pack">Transcript-to-Social Pack</a></p>
+<h4>24. Marketing Engineering Skills</h4>
+<p><a href="https://github.com/Ryze-AI-Adgent/marketing-engineering-skills">Ryze-AI-Adgent/marketing-engineering-skills</a> · 9,301 stars · 613 forks. 49 free marketing skills for Claude Code and claude.ai.</p>
+<p><strong>Ways to make money:</strong></p><ol><li><strong>Ad account audits.</strong> Most ad accounts leak money on poor targeting and tired ads. Audit the account, show the waste and sell the fixes.</li><li><strong>Testing plans.</strong> Clients on a monthly plan get two new landing page or email tests every week, each with a clear winner rule.</li><li><strong>Campaign planning for agencies.</strong> Agencies short on strategists buy finished campaign plans they can present as their own.</li></ol>
+<p><strong>The wrong prompt</strong></p><pre>Fix my marketing.</pre><p><strong>Why it fails:</strong> no channel, no data and no goal. The answer is a generic checklist.</p>
+<p><strong>The right prompt</strong></p><pre>Use the marketing skills. Attached: 90 days of ad account data and our landing page.
+
+Audit the account for wasted spend, weak ads and poor targeting.
+
+Then propose two landing page tests, each with the hypothesis, the variant copy and the metric that picks the winner. Rank everything by expected effect on cost per lead.</pre><p><strong>Why it works:</strong> data goes in, the audit has three targets, and every test has a rule for winning.</p>
+<p><strong>Agent Studio template</strong></p><pre>AGENT: Growth Marketer
+SKILLS: marketing-engineering-skills
+HEARTBEAT: weekly
+TRIGGER: weekly run per client
+STEPS: review ad and email numbers; pick 2 tests; write variants; launch
+OUTPUT: test log in the CRM
+HANDOFF: push when a test hits significance</pre>
+<figure><img src="https://jasoncolapietro.github.io/annual-issue-2026/img/24-growth-marketer-workflow.png" alt="Growth Marketer workflow: Two new tests launch every week"><figcaption>Growth Marketer workflow · trigger, 4 steps, output, handoff</figcaption></figure>
+<p>Suede templates to start from: <a href="https://suedeai.app/templates/ad-campaign-auditor">Ad Campaign Auditor</a> · <a href="https://suedeai.app/templates/email-nurture-sequence">Email Nurture Sequence</a> · <a href="https://suedeai.app/templates/lead-magnet-builder">Lead Magnet Builder</a></p>
+<h4>25. LinkedIn Skills</h4>
+<p><a href="https://github.com/sergebulaev/linkedin-skills">sergebulaev/linkedin-skills</a> · 6,580 stars · 1,061 forks. Twelve skills that write human-sounding LinkedIn posts and comments, analyze the feed and build a posting cadence.</p>
+<p><strong>Ways to make money:</strong></p><ol><li><strong>Founder ghostwriting.</strong> Founders know LinkedIn brings deals and never find the time. Write and schedule their posts for a monthly fee.</li><li><strong>Comment strategy.</strong> A sharp comment on a buyer&#x27;s post gets seen by the buyer. The skills draft comments that add a point of view, and the founder approves them.</li><li><strong>Posts to booked calls.</strong> Track which posts start conversations and steer each one to a call. The client is buying meetings, and posts are how they arrive.</li></ol>
+<p><strong>The wrong prompt</strong></p><pre>Write a viral LinkedIn post about leadership.</pre><p><strong>Why it fails:</strong> no story, no voice and no buyer. It produces the same post as everyone else&#x27;s.</p>
+<p><strong>The right prompt</strong></p><pre>Use the LinkedIn skills.
+
+I am the founder of a logistics software company. My buyers are operations VPs. Here are three things that happened in my business this week: [notes].
+
+Pick the one with the best story. Write the post in my voice, using the two samples attached, and open with the moment, not the lesson.
+
+Then draft comments for five recent posts by operations VPs. Each comment has to add a real point.</pre><p><strong>Why it works:</strong> real events, a voice to match, a named buyer and comments worth reading.</p>
+<p><strong>Agent Studio template</strong></p><pre>AGENT: LinkedIn Ghostwriter
+SKILLS: linkedin-skills
+HEARTBEAT: weekdays 7am
+TRIGGER: daily run
+STEPS: read the feed; write 1 post; draft 5 comments on target buyers&#x27; posts
+OUTPUT: post queued in Buffer, comments sent for approval
+HANDOFF: push when a buyer replies or DMs</pre>
+<figure><img src="https://jasoncolapietro.github.io/annual-issue-2026/img/25-linkedin-ghostwriter-workflow.png" alt="LinkedIn Ghostwriter workflow: One post and five comments every weekday"><figcaption>LinkedIn Ghostwriter workflow · trigger, 3 steps, output, handoff</figcaption></figure>
+<p>Suede templates to start from: <a href="https://suedeai.app/templates/social-media-manager">AI Social Media Manager</a> · <a href="https://suedeai.app/templates/brand-voice-profile">Brand Voice Profile</a></p>
+<h3>Where to start in 2027</h3>
+<p>The winners next year will not be the people who install the most skills. They will be the ones who chain three or four into one agent team that sells a single outcome.</p><p>A starter stack that pays for itself in a month:</p>
+<ol><li><strong>List Builder</strong> (Apify) finds the prospects.</li><li><strong>AI Visibility Analyst</strong> (Suede Creator Skills) runs a free audit on each one.</li><li><strong>Speed-to-Lead</strong> (n8n MCP) follows up inside a minute and books the call.</li><li><strong>Social Desk</strong> (Suede Social Posting) keeps the brand in front of them while they decide.</li></ol>
+<p>Pick one template from this issue, load it into Suede Agent Studio at agents.suedeai.ai this week, and let it run.</p>
+<p><em>Star and fork counts were pulled from GitHub on December 13, 2026. Each repo is linked at its entry.</em></p>
+</article></body></html>
