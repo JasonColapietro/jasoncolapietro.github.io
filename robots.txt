@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jasoncolapietro.github.io/sitemap.xml
+Sitemap: https://jasoncolapietro.github.io/suede-geo-book/sitemap.xml
+Sitemap: https://jasoncolapietro.github.io/palm-and-peak-roofing/sitemap.xml
